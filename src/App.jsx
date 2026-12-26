@@ -2,24 +2,24 @@ import { socialLinks } from "./data";
 
 export default function SocialRedirectPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#0a1220] via-[#0f1b35] to-black flex items-center justify-center px-4">
-      <div className="w-full max-w-md bg-black/60 backdrop-blur-xl rounded-3xl shadow-2xl border border-white/10 p-6">
-        <div className="flex justify-center mb-4">
+    <div className="site-page min-h-screen flex flex-col items-center justify-center gap-6 px-4 py-8">
+      <header className="letterhead" aria-label="Doctor and clinic information">
+        <h1 className="sr-only">Dr. Qasim Khan — LESS &amp; Robo Clinics and Centre</h1>
+        <div className="letterhead-doctor">
           <img
-            src="/dr_profile.png"
-            alt="Doctor Logo"
-            className="w-28 h-28 object-contain rounded-full bg-white/5 p-2"
+            src="/letterhead.png"
+            alt="Dr. Qasim Khan. Laser, Laparoscopy, Endoscopy & Robotic Surgeon. MBBS MS (DNB) FMAS FIAGES FALS. Ex Assistant Professor at KEM, Senior Resident SION Hospital, Registrar Rajawadi Hospital. Fellowship in Minimal Invasive Surgery and Fellowship in Advanced Laparoscopy Surgery."
           />
         </div>
+        <div className="letterhead-clinic">
+          <img
+            src="/letterhead.png"
+            alt="LESS & Robo Clinics and Centre. Laser Laparoscopy Endoscopy & Robotic Surgical Services: Laser, Laparoscopy, Endoscopy, Robotic."
+          />
+        </div>
+      </header>
 
-        <h1 className="text-white text-xl font-semibold text-center">
-          Dr. Qasim Khan
-        </h1>
-        <p className="text-blue-300 text-md text-center mb-6">
-          Consultant General Endoscopic,
-          <br /> Laproscopic & Laser Surgeon
-        </p>
-
+      <main className="social-panel w-full max-w-md rounded-3xl p-5 sm:p-6" aria-label="Social media links">
         <div className="space-y-4">
           {socialLinks.map((item, index) => (
             <a
@@ -27,23 +27,23 @@ export default function SocialRedirectPage() {
               href={item.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center justify-between w-full h-20 bg-gradient-to-r from-[#0f1b35] to-[#16284f] hover:from-[#16284f] hover:to-[#1f3a75] transition-all duration-300 rounded-xl px-5 text-white shadow-lg"
+              className="social-link group flex items-center justify-between gap-2 w-full min-h-20 rounded-xl px-4 py-4"
             >
-              <div className="flex items-center gap-4">
-                <img src={item.icon} alt="" />
-                <span className="font-medium tracking-wide">{item.name}</span>
+              <div className="flex min-w-0 items-center gap-3">
+                <img src={item.icon} alt="" className="h-10 w-10 shrink-0 object-contain" />
+                <span className="font-medium text-sm sm:text-base">{item.name}</span>
               </div>
-              <span className="text-sm text-blue-200 group-hover:text-white">
+              <span className="social-link-action shrink-0 text-xs sm:text-sm">
                 Open
               </span>
             </a>
           ))}
         </div>
 
-        <p className="text-center text-gray-400 text-xs mt-6">
+        <p className="text-center text-[#526675] text-xs mt-6">
           © 2026 Dr. Qasim Khan • All Rights Reserved
         </p>
-      </div>
+      </main>
     </div>
   );
 }

@@ -1,28 +1,28 @@
 export const socialLinks = [
 {
+name: "Google Profile",
+url: "https://share.google/D59TiJ503yUTlvnJh",
+icon: "/icons/gmb.svg",
+},
+{
+name: "Website",
+url: "https://lessandrobo.com",
+icon: "/icons/Website.svg",
+},
+{
 name: "Instagram",
-url: "https://instagram.com/drqasimkhanofficial",
+url: "https://www.instagram.com/lessandrobo",
 icon: '/icons/Instagram.svg',
 },
 {
 name: "Facebook",
-url: "https://www.facebook.com/share/1BXQ6uM74S/",
+url: "https://www.facebook.com/people/Lessandrobo/61597715682442/",
 icon: "/icons/Facebook.svg",
 },
 {
 name: "LinkedIn",
-url: "https://www.linkedin.com/in/dr-qasim-khan-undefined-990325399",
+url: "https://www.linkedin.com/in/qasim-khan-051413458/",
 icon: "/icons/LinkedIn.svg",
-},
-{
-name: "Google Profile",
-url: "https://share.google/2taLAUqhF36LWLxfW",
-icon: "/icons/gmb.svg",
-},
-{
-name: "Twitter (X)",
-url: "https://x.com/dr_qasimkhan?t=f6gx3hs6By_fLJh14H6p_A&s=09",
-icon: "/icons/Twitter.svg",
 },
 {
 name: "YouTube",
